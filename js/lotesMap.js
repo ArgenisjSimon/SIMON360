@@ -765,7 +765,161 @@ window.lotesMap = (function () {
         });
     }
 
+    // ── Plano para imprimir (27NOV2026) ──────────────────────────
+    //
+    // Pedido de Cesar Navarrete: "pintar los tablones de la ruta para
+    // imprimir y entregar a la gerencia". Es lo que hacían a mano con
+    // marcadores sobre el plano de papel.
+    //
+    // Se dibuja un SVG con los mismos polígonos y colores del mapa, y no
+    // se imprime el Leaflet: el satélite sale oscuro y gasta tinta, las
+    // teselas a veces no terminan de cargar antes del diálogo de impresión,
+    // y un mapa con zoom imprime solo lo que está en pantalla. El SVG
+    // es la finca entera, en blanco, como el plano que ya conocen.
+    //
+    // Proyección equirectangular con corrección por coseno de la latitud:
+    // a la escala de una finca la diferencia con Mercator no se ve.
+    function planoSvg(mapId) {
+        const s = estados[mapId];
+        if (!s) return '';
+
+        const piezas = [];   // { lote, anillos: [[[x,y],...]], centro }
+        let lat0 = null;
+
+        Object.values(s.poligonos).forEach(p => {
+            const fc = p.capa.toGeoJSON();
+            const anillos = [];
+            (fc.features || [fc]).forEach(f => {
+                const g = f.geometry || f;
+                if (!g) return;
+                if (g.type === 'Polygon') anillos.push(...g.coordinates);
+                else if (g.type === 'MultiPolygon') g.coordinates.forEach(pol => anillos.push(...pol));
+            });
+            if (anillos.length === 0) return;
+
+            const c = s.etiquetas[p.lote.id]?.getLatLng() || p.capa.getBounds().getCenter();
+            if (lat0 === null) lat0 = c.lat;
+            piezas.push({ lote: p.lote, anillos: anillos, centro: [c.lng, c.lat] });
+        });
+
+        if (piezas.length === 0) return '';
+
+        const k = Math.cos((lat0 || 0) * Math.PI / 180);
+        const pr = ([lon, lat]) => [lon * k, -lat];
+
+        let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+        piezas.forEach(pz => pz.anillos.forEach(a => a.forEach(pt => {
+            const [x, y] = pr(pt);
+            if (x < minX) minX = x; if (x > maxX) maxX = x;
+            if (y < minY) minY = y; if (y > maxY) maxY = y;
+        })));
+
+        const ANCHO = 1000, MARGEN = 10;
+        const esc = (ANCHO - 2 * MARGEN) / Math.max(maxX - minX, 1e-9);
+        const ALTO = Math.round((maxY - minY) * esc + 2 * MARGEN);
+        const xy = pt => {
+            const [x, y] = pr(pt);
+            return [((x - minX) * esc + MARGEN).toFixed(1), ((y - minY) * esc + MARGEN).toFixed(1)];
+        };
+
+        // En papel el relleno va casi lleno: no hay satélite que dejar ver.
+        // Sin esa labor, gris muy claro; lo no sembrable y lo que el filtro
+        // deja afuera, en blanco con borde: siguen siendo referencia.
+        function relleno(lote) {
+            if (lote.atenuado) return { fill: '#ffffff', op: 1 };
+            const c = lote.estadoLabor ? colorEstado(lote.estadoLabor) : null;
+            if (c) return { fill: c, op: 0.85 };
+            if (!lote.esSembrable) return { fill: '#ffffff', op: 1 };
+            return { fill: '#e5e7eb', op: 1 };
+        }
+
+        // Los no sembrables abajo: sus bordes no tapan a los tablones.
+        piezas.sort((a, b) => (a.lote.esSembrable ? 1 : 0) - (b.lote.esSembrable ? 1 : 0));
+
+        const poligonos = piezas.map(pz => {
+            const d = pz.anillos
+                .map(a => 'M' + a.map(pt => xy(pt).join(',')).join('L') + 'Z')
+                .join('');
+            const r = relleno(pz.lote);
+            return `<path d="${d}" fill="${r.fill}" fill-opacity="${r.op}" fill-rule="evenodd"
+                          stroke="#374151" stroke-width="0.6"/>`;
+        }).join('');
+
+        // El rótulo se achica con el tablón: en una finca de 168 tablones un
+        // tamaño fijo encima a los vecinos.
+        // Los no sembrables sin rótulo (vías, caños): solo si tienen la labor.
+        const rotulos = piezas.filter(pz => pz.lote.esSembrable
+                                         || (pz.lote.estadoLabor && pz.lote.estadoLabor !== 'sin')).map(pz => {
+            let w = Infinity;
+            pz.anillos.slice(0, 1).forEach(a => {
+                const xs = a.map(pt => (pr(pt)[0] - minX) * esc);
+                w = Math.max(...xs) - Math.min(...xs);
+            });
+            const fs = Math.max(5, Math.min(22, w / 4)).toFixed(1);
+            const [cx, cy] = xy(pz.centro);
+            const veces = Number(pz.lote.pasadas) || 0;
+            const extra = veces > 1 ? ` x${veces}` : '';
+            return `<text x="${cx}" y="${cy}" font-size="${fs}" text-anchor="middle"
+                          dominant-baseline="middle" font-family="Arial,sans-serif"
+                          font-weight="700" fill="#111827" stroke="#ffffff"
+                          stroke-width="${(fs / 4).toFixed(1)}" paint-order="stroke">${_escapar(pz.lote.nombre || '')}${extra}</text>`;
+        }).join('');
+
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${ANCHO} ${ALTO}"
+                     preserveAspectRatio="xMidYMid meet"
+                     style="width:100%;height:100%;display:block">${poligonos}${rotulos}</svg>`;
+    }
+
+    // Los colores del mapa, para que la leyenda impresa diga lo mismo.
+    function coloresEstado() {
+        return {
+            ejecutada: colorEstado('ejecutada'),
+            vencida: colorEstado('vencida'),
+            pendiente: colorEstado('pendiente'),
+            noaplica: colorEstado('noaplica')
+        };
+    }
+
+    // Imprime solo la hoja, en un iframe aparte. Con window.print() sobre la
+    // página entera el resto de la pantalla (menú, mapa, listado) seguía
+    // ocupando lugar aunque se ocultara, y salían hojas en blanco. La hoja
+    // lleva sus estilos en línea justamente para poder viajar sola.
+    function imprimirHoja(idElemento, titulo) {
+        const el = document.getElementById(idElemento);
+        if (!el) return;
+
+        const marco = document.createElement('iframe');
+        marco.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
+        document.body.appendChild(marco);
+
+        const doc = marco.contentWindow.document;
+        doc.open();
+        doc.write(`<!doctype html><html><head><meta charset="utf-8">
+            <title>${_escapar(titulo || 'Ruta de labor')}</title>
+            <style>
+                @page { size: letter landscape; margin: 10mm; }
+                body { margin: 0; font-family: Arial, sans-serif; color: #111827;
+                       -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+                table { page-break-inside: auto; }
+                tr { page-break-inside: avoid; }
+                .salto { page-break-before: always; }
+            </style></head><body>${el.innerHTML}</body></html>`);
+        doc.close();
+
+        // Se espera a que el iframe termine de componer antes de imprimir; y
+        // se quita después, no antes: algunos navegadores imprimen en
+        // segundo plano y un iframe borrado sale en blanco.
+        setTimeout(() => {
+            marco.contentWindow.focus();
+            marco.contentWindow.print();
+            setTimeout(() => marco.remove(), 1000);
+        }, 250);
+    }
+
     return {
+        planoSvg,
+        coloresEstado,
+        imprimirHoja,
         init,
         setLayer,
         enfocarLote,
