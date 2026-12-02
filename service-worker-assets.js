@@ -25,7 +25,7 @@
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-dT6X4w\/I\/OUEagpGG1v19sddWYUA+9+\/cgRuNKnYMNc=",
+      "hash": "sha256-GPeAozwl3gjc8+HTGNhvUM+KG3mZrrxSEpWvkPMRfYQ=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-prpRGQm1eiX0Sb1gaq953zQXVXubBKf853lt7hx5hWE=",
+      "hash": "sha256-QyobzYbVRTexN1jWXhxzQ28tSIqtLXKccLl9dmCzyuM=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -161,7 +161,7 @@
       "url": "_framework\/System.Collections.Specialized.wasm"
     },
     {
-      "hash": "sha256-LlrUIfIZh8JymYeUuFr0Xkbj9MAnO4CRTLwFDo6ajw4=",
+      "hash": "sha256-FXtpeNkqpC7pVPQQNEXD8ER2AdnZMhJVV6PfrlyiuTE=",
       "url": "_framework\/System.Collections.wasm"
     },
     {
@@ -257,7 +257,7 @@
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-JquJwYAd+MMc\/FDJ8js4uJOK7pk\/hHl\/m1TRxBc5IqQ=",
+      "hash": "sha256-HO\/2cXX\/iBBfu4BP4xK2c+T1I8dVgp2aldXgdEflLqc=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -313,7 +313,7 @@
       "url": "ayuda.json"
     },
     {
-      "hash": "sha256-C7cc\/KE+iu2BwW7WiIjJAZKQAzQ5LzCdApwXyXoPKr0=",
+      "hash": "sha256-clPDVdOarQsmzunnV8sEvEN+Uk\/q89JX9JRZgsiUDzA=",
       "url": "css\/app.css"
     },
     {
@@ -357,7 +357,7 @@
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-GyRWMrxaW5ojIALpsGeH872hXxIC6pbUyk\/F5rTrJ4g=",
+      "hash": "sha256-EKIyhputTjkQiqi2ynzY+v3y+nKN3TRH7T8yYzjrbGc=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -461,7 +461,7 @@
       "url": "js\/fitnessDictado.js"
     },
     {
-      "hash": "sha256-FGNBg1MndFN3IJtBJjFtYvrUvxo1ydIC+Vd251vGgHM=",
+      "hash": "sha256-U8Yz8mwG3uO6jjcGJwZrLX4664C5DXGYwJVtgUdO2XM=",
       "url": "js\/front.js"
     },
     {
@@ -597,5 +597,5 @@
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "qyAA5MEb"
+  "version": "LYmTdSvl"
 };

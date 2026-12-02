@@ -319,9 +319,10 @@ code {
 }
 
 /* ── Lo que la barra de pestañas desplaza ────────────────────────────
-   El riel superior es fijo y mide 64px. Con la tira de pestañas pasa a
-   112px, así que las dos cosas que viven debajo de él tienen que bajar:
-   el menú lateral y el contenido.
+   El riel superior es fijo y mide 56px (py-1 + logo h-12). Con la tira de
+   pestañas pasa a 92px, así que las dos cosas que viven debajo de él
+   tienen que bajar: el menú lateral y el contenido. (Hasta DIC 2026 medía
+   64/112: se achicó porque sobraba aire arriba y abajo del chip.)
 
    POR QUÉ ACÁ Y NO EN EL RAZOR. Los dos elementos los manipula el JS del
    riel: al menú le pone y le saca "hidden2" para abrirlo y cerrarlo, y al
@@ -330,17 +331,19 @@ code {
    había puesto — el menú queda abierto solo y el contenido no se corre.
    Desde CSS el ajuste no le disputa el atributo a nadie.
 
-   Los 112px y los 88px están MEDIDOS contra el riel renderizado, no
-   estimados. Si cambia la barra, se vuelven a medir. Y si parecen
-   equivocados, recargar sin caché ANTES de tocarlos: este archivo lo
-   cachea el navegador y la hoja de Tailwind se genera en el build, así que
-   es fácil estar mirando estilos que no son los del código. */
+   Los 92px y los 68px están MEDIDOS contra el riel renderizado, no
+   estimados (el contenido baja además el <br> que hay después del nav, de
+   ahí que su margen sea menor que el alto de la barra). Si cambia la
+   barra, se vuelven a medir. Y si parecen equivocados, recargar sin caché
+   ANTES de tocarlos: este archivo lo cachea el navegador y la hoja de
+   Tailwind se genera en el build, así que es fácil estar mirando estilos
+   que no son los del código. */
 .con-pestanas #drawer-navigations {
-    padding-top: 112px;
+    padding-top: 92px;
 }
 
 .con-pestanas #content > div {
-    margin-top: 88px;
+    margin-top: 68px;
 }
 
 /* ── El envoltorio de cada pantalla abierta ──────────────────────────

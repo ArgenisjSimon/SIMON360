@@ -117,14 +117,37 @@
     };
 
     // Desliza la barra de chips de categorías del Home (las flechas ‹ ›).
-    // Solo hace falta en pantallas angostas: en escritorio los chips bajan
-    // de línea y no hay nada que deslizar. Avanza casi un ancho de barra,
-    // así el último chip visible queda a la vista como referencia.
+    // Los chips van en UNA fila en todos los anchos. Avanza casi un ancho de
+    // barra, así el último chip visible queda a la vista como referencia.
     window.desplazarChipsCategorias = (direccion) => {
         const barra = document.getElementById('chips-categorias');
         if (!barra) return;
         barra.scrollBy({ left: direccion * barra.clientWidth * 0.8, behavior: 'smooth' });
     };
+
+    // Muestra las flechas solo si hay chips que no entran, y apaga la del
+    // extremo al que ya se llegó. Se llama desde Home al renderizar y se
+    // recalcula sola al deslizar y al cambiar el ancho de la ventana.
+    window.estadoFlechasChips = () => {
+        const barra = document.getElementById('chips-categorias');
+        const prev = document.getElementById('chips-categorias-prev');
+        const next = document.getElementById('chips-categorias-next');
+        if (!barra || !prev || !next) return;
+
+        const sobra = barra.scrollWidth - barra.clientWidth > 2;
+        prev.style.display = next.style.display = sobra ? '' : 'none';
+        if (!sobra) return;
+
+        prev.disabled = barra.scrollLeft <= 2;
+        next.disabled = barra.scrollLeft + barra.clientWidth >= barra.scrollWidth - 2;
+    };
+
+    // scroll no burbujea: se escucha en captura para no tener que engancharse
+    // a la barra, que Blazor crea y destruye al entrar y salir del Home.
+    document.addEventListener('scroll', (e) => {
+        if (e.target && e.target.id === 'chips-categorias') window.estadoFlechasChips();
+    }, true);
+    window.addEventListener('resize', () => window.estadoFlechasChips());
 
     window.scrollToSection = (index) => {
         const element = document.getElementById(`section-${index}`);
