@@ -25,7 +25,7 @@
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-GPeAozwl3gjc8+HTGNhvUM+KG3mZrrxSEpWvkPMRfYQ=",
+      "hash": "sha256-ttGPiLjdrauFDnGEFmIi1yps+xOquxkp1m4WJX3g+5Y=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-QyobzYbVRTexN1jWXhxzQ28tSIqtLXKccLl9dmCzyuM=",
+      "hash": "sha256-dIdxdFaTEtfrFerGGXUaBBXoSyXw3ZV67romjX0J4lM=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -257,7 +257,7 @@
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-HO\/2cXX\/iBBfu4BP4xK2c+T1I8dVgp2aldXgdEflLqc=",
+      "hash": "sha256-9pIRGh+5Wkco5PfwZmk34h4nIfjtxkNYLoyQXkcGAuA=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -597,5 +597,5 @@
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "LYmTdSvl"
+  "version": "mDErTQ5G"
 };
