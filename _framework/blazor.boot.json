@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "SIMON_WEB_360",
   "resources": {
-    "hash": "sha256-xpaVuuMhU+CJbsFRAP/4b1B25Wv4j4fgIeLd+rLntcs=",
+    "hash": "sha256-OyyRdeecSAqgUXxebujWkRLxw7cz/Ewd8QtvR8tsWgQ=",
     "jsModuleNative": {
       "dotnet.native.8.0.34.iovo5jrt5y.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -44,7 +44,7 @@
       "Microsoft.Extensions.Primitives.wasm": "sha256-06S5VedjumzYQh0a2LXtxGJMF+unjR3HnNt11RZBIFs=",
       "Microsoft.JSInterop.wasm": "sha256-VpUTT/sDBThdnGUSBDwqipGoxwxTqS321OVmSq3tIxc=",
       "Microsoft.JSInterop.WebAssembly.wasm": "sha256-1RU3QxK6cl9SuFE8eHdLid3P8O0LfOJRvWRfXJFBsG0=",
-      "SIMON_WEB_360.wasm": "sha256-dIdxdFaTEtfrFerGGXUaBBXoSyXw3ZV67romjX0J4lM=",
+      "SIMON_WEB_360.wasm": "sha256-bKYLDTw5EzVOEqYnPHfRBaENxDu0E79XnZKALtwtsKc=",
       "System.Collections.Concurrent.wasm": "sha256-pP6Uyn8ukjRtGZWuGnuVL1Z2JEpKrS67yT69Je2yqtU=",
       "System.Collections.NonGeneric.wasm": "sha256-RyDMv9ZDMPug24LdGZGls17tXKJktIPGn2cvUe7yRpc=",
       "System.Collections.Specialized.wasm": "sha256-K8nEh1LxUEOz7DpUVF+1G65E4JXCcXFuq6dK9qgWrEU=",

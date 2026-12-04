@@ -25,7 +25,7 @@
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-ttGPiLjdrauFDnGEFmIi1yps+xOquxkp1m4WJX3g+5Y=",
+      "hash": "sha256-se1H64knHDTn5u\/SdvUwyHsXBGqc7yYApg21mlo+\/Rc=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-dIdxdFaTEtfrFerGGXUaBBXoSyXw3ZV67romjX0J4lM=",
+      "hash": "sha256-bKYLDTw5EzVOEqYnPHfRBaENxDu0E79XnZKALtwtsKc=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -357,7 +357,7 @@
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-EKIyhputTjkQiqi2ynzY+v3y+nKN3TRH7T8yYzjrbGc=",
+      "hash": "sha256-Klx+il06voBZ5wC3CcOWaZX+5OKw8THIVLfAVLOWL6U=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -597,5 +597,5 @@
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "mDErTQ5G"
+  "version": "CHyXe6yr"
 };
