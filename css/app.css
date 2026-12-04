@@ -414,3 +414,23 @@ code {
 @media (prefers-reduced-motion: reduce) {
     .llamado-pista { animation: none; }
 }
+
+/* ── Campos en modo oscuro (04DIC2026) ───────────────────────────────────
+   Muchos campos ponen fondo oscuro (dark:bg-gray-800) pero no color de letra,
+   y heredan el gris oscuro de la página: el texto se pierde en el fondo
+   (Compras, Tabulador MP, Cédulas de costeo, Ruta Segura, filtros de reportes…).
+
+   Esta regla les da letra clara SOLO en modo oscuro y SOLO si el campo no
+   tiene fondo propio o tiene un fondo de modo oscuro. Un campo que se queda
+   blanco en modo oscuro (bg-white sin dark:bg-) no se toca: ahí la letra
+   clara sería la que desaparece.
+
+   Especificidad 0,0,3 a propósito: le gana al "color: inherit" del preflight
+   de Tailwind (0,0,1) y pierde contra CUALQUIER clase (text-*, dark:text-*,
+   OcolorTexto), así que la pantalla que ya eligió su color sigue mandando.
+   color-scheme: dark pinta oscuros el calendario de las fechas y las
+   opciones de los <select>. */
+html:where(.dark) body :is(input, select, textarea):where(:not([class*="bg-"]), [class*="dark:bg-"]) {
+    color: rgb(var(--c-neutral-100, 243 244 246));
+    color-scheme: dark;
+}
