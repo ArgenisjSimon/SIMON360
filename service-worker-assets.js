@@ -1,4 +1,4 @@
-self.assetsManifest = {
+﻿self.assetsManifest = {
   "assets": [
     {
       "hash": "sha256-gvHfnndfEu1tRf0rFb5988rWq7ITIotOaE8+AMbKYbc=",
@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-kPxNA3qXxlsf1wdYQ2tMtn1mD9kh12L5lUIokvRx9ik=",
+      "hash": "sha256-6Y\/rq8+bYY4wcQtFzSc2CoTcxdrvn07RLoYobpFExcs=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-JeiuqaWeJ9DfA84ucA7V9129teoA3EUFxBmJtKhsxlU=",
+      "hash": "sha256-S0zhzQ+tH7svh+4G3Px+oaun0XYNRAW1mrUhw8ZJVo8=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -241,7 +241,7 @@ self.assetsManifest = {
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-TDEavfOvsGcblZA979w52PsNsEJPNlocDdUIN\/WDchI=",
+      "hash": "sha256-TZDT\/TBk9iJWU3KeHN1h4w1K8VQHIj0sOhKMXr1n3MQ=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
@@ -257,7 +257,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-rlI7ArcUW\/SOXRhFBlCyNDvkqjz2KNjsL6nTmXCBq2g=",
+      "hash": "sha256-9pIRGh+5Wkco5PfwZmk34h4nIfjtxkNYLoyQXkcGAuA=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -385,12 +385,24 @@ self.assetsManifest = {
       "url": "Imagenes\/Imagen1.png"
     },
     {
+      "hash": "sha256-mga\/NjRvEoqZ2pMvjrgl65RAlDa+POCN5NmRwJKyBE0=",
+      "url": "Imagenes\/LogoCreceArroz.png"
+    },
+    {
       "hash": "sha256-Hgq72CjDrCko1pLitBjYjYpRpqwaEDyTWdDAtfSVzSQ=",
       "url": "Imagenes\/Logo-FLAR.png"
     },
     {
       "hash": "sha256-IwagogU9n327GMlpr6xLIUqdQUSfid85FuJJZKxbth4=",
       "url": "Imagenes\/logo-full.png"
+    },
+    {
+      "hash": "sha256-fscSu8+Tc8Uy9eSqshz5DHfe6sMdBVouxUZFFcNv44s=",
+      "url": "Imagenes\/LogoSimon(1).png"
+    },
+    {
+      "hash": "sha256-H1Kho7Qa0NH7+UuT7g7XqugU1yMu5ZYD2GNCGDg6IhE=",
+      "url": "Imagenes\/logosimon.png"
     },
     {
       "hash": "sha256-JNIBeIG+g\/9UNr1bRCEpZoO7r0d7ae6zl2Ro7+5VgEw=",
@@ -401,16 +413,8 @@ self.assetsManifest = {
       "url": "Imagenes\/logo-sm2.png"
     },
     {
-      "hash": "sha256-mga\/NjRvEoqZ2pMvjrgl65RAlDa+POCN5NmRwJKyBE0=",
-      "url": "Imagenes\/LogoCreceArroz.png"
-    },
-    {
-      "hash": "sha256-H1Kho7Qa0NH7+UuT7g7XqugU1yMu5ZYD2GNCGDg6IhE=",
-      "url": "Imagenes\/logosimon.png"
-    },
-    {
-      "hash": "sha256-fscSu8+Tc8Uy9eSqshz5DHfe6sMdBVouxUZFFcNv44s=",
-      "url": "Imagenes\/LogoSimon(1).png"
+      "hash": "sha256-IwagogU9n327GMlpr6xLIUqdQUSfid85FuJJZKxbth4=",
+      "url": "Imagenes\/simon.png"
     },
     {
       "hash": "sha256-VhHKUPf4XxkjClA95dsQzaxu\/F5pT90ggbjeNT3AfOc=",
@@ -419,10 +423,6 @@ self.assetsManifest = {
     {
       "hash": "sha256-CCjSH3JZFd2X1ZlVqf43oMF3Af9tiWpjnAF3qSuI0iE=",
       "url": "Imagenes\/simon-tutor.gif"
-    },
-    {
-      "hash": "sha256-IwagogU9n327GMlpr6xLIUqdQUSfid85FuJJZKxbth4=",
-      "url": "Imagenes\/simon.png"
     },
     {
       "hash": "sha256-SDtGecDbAwbc2EcbzhCIffW56Ep0T3lrO0UwOLPtQc4=",
@@ -585,17 +585,17 @@ self.assetsManifest = {
       "url": "lib\/xlsx\/xlsx.full.min.js"
     },
     {
-      "hash": "sha256-Y3j9JluobN4c4s48VSulQyUJoR82Xh1vcBy32NOllhk=",
-      "url": "manifest-fitness.webmanifest"
-    },
-    {
       "hash": "sha256-wGh\/cF3QEhY03wIcYSFKMEw6oeaCdsK8sqasms1REk4=",
       "url": "manifest.webmanifest"
+    },
+    {
+      "hash": "sha256-Y3j9JluobN4c4s48VSulQyUJoR82Xh1vcBy32NOllhk=",
+      "url": "manifest-fitness.webmanifest"
     },
     {
       "hash": "sha256-4CcnBRxox7QRiz4bwzI08xSAEiMe3TwSeEXdlSX6fOs=",
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "cTedzcBh"
+  "version": "vuZhqCrh"
 };
