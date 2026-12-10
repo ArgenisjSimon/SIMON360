@@ -1,4 +1,4 @@
-﻿self.assetsManifest = {
+self.assetsManifest = {
   "assets": [
     {
       "hash": "sha256-gvHfnndfEu1tRf0rFb5988rWq7ITIotOaE8+AMbKYbc=",
@@ -25,7 +25,7 @@
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-6Y\/rq8+bYY4wcQtFzSc2CoTcxdrvn07RLoYobpFExcs=",
+      "hash": "sha256-LJVRJuXn+cJerMSQjV1cR9vnG8tZZbUDj7xJAba3D1U=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -33,7 +33,7 @@
       "url": "_framework\/Microsoft.AspNetCore.Components.Forms.wasm"
     },
     {
-      "hash": "sha256-IFMyYrmhSFvYPtgJN2RptfCqqTx5tLjpz4ObX26ohFU=",
+      "hash": "sha256-ZSN9G5E68hNKs6cBbdFsrcmCqhjJ+Mqenm1JI1Qtz5o=",
       "url": "_framework\/Microsoft.AspNetCore.Components.wasm"
     },
     {
@@ -145,7 +145,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-S0zhzQ+tH7svh+4G3Px+oaun0XYNRAW1mrUhw8ZJVo8=",
+      "hash": "sha256-7YA3kpP+lO3fkUAab\/ywzzbQAsZfffsR6nIWiBOGxdI=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -357,7 +357,7 @@
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-LvU1FTVHM4YSb1o7Or0u5pkYPyOXyjj+t5AaNI3vsRM=",
+      "hash": "sha256-g0x9oQqaHoezQLFl9I0TbBGtZryCIkoFXgQMvmvlxvM=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -597,5 +597,5 @@
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "vuZhqCrh"
+  "version": "3Id1xdAX"
 };
