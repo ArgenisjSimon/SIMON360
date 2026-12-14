@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-YJm+0CE\/VP3M1IeK7oZQLonvIuGY+wrhS+aQ9dLqOpU=",
+      "hash": "sha256-XMKvmCHyAHhrb99EG898LZb\/FjwFUmTDIJD91BILG\/c=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-2X3YOYUG27vkPANn0u21yXCgpnez8xRnCQTD3dByqdc=",
+      "hash": "sha256-0Eyk0RiD9YCAiEt7rwpUWIHB+FzlFz0Z\/caCyubBVec=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -241,7 +241,7 @@ self.assetsManifest = {
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-TZDT\/TBk9iJWU3KeHN1h4w1K8VQHIj0sOhKMXr1n3MQ=",
+      "hash": "sha256-TDEavfOvsGcblZA979w52PsNsEJPNlocDdUIN\/WDchI=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
@@ -257,7 +257,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-9pIRGh+5Wkco5PfwZmk34h4nIfjtxkNYLoyQXkcGAuA=",
+      "hash": "sha256-rlI7ArcUW\/SOXRhFBlCyNDvkqjz2KNjsL6nTmXCBq2g=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -357,7 +357,7 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-g0x9oQqaHoezQLFl9I0TbBGtZryCIkoFXgQMvmvlxvM=",
+      "hash": "sha256-eGPUEziqmQUbRxQ3UupPe0swbt\/JkQdDZlxGCds5gvs=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -385,24 +385,12 @@ self.assetsManifest = {
       "url": "Imagenes\/Imagen1.png"
     },
     {
-      "hash": "sha256-mga\/NjRvEoqZ2pMvjrgl65RAlDa+POCN5NmRwJKyBE0=",
-      "url": "Imagenes\/LogoCreceArroz.png"
-    },
-    {
       "hash": "sha256-Hgq72CjDrCko1pLitBjYjYpRpqwaEDyTWdDAtfSVzSQ=",
       "url": "Imagenes\/Logo-FLAR.png"
     },
     {
       "hash": "sha256-IwagogU9n327GMlpr6xLIUqdQUSfid85FuJJZKxbth4=",
       "url": "Imagenes\/logo-full.png"
-    },
-    {
-      "hash": "sha256-fscSu8+Tc8Uy9eSqshz5DHfe6sMdBVouxUZFFcNv44s=",
-      "url": "Imagenes\/LogoSimon(1).png"
-    },
-    {
-      "hash": "sha256-H1Kho7Qa0NH7+UuT7g7XqugU1yMu5ZYD2GNCGDg6IhE=",
-      "url": "Imagenes\/logosimon.png"
     },
     {
       "hash": "sha256-JNIBeIG+g\/9UNr1bRCEpZoO7r0d7ae6zl2Ro7+5VgEw=",
@@ -413,8 +401,16 @@ self.assetsManifest = {
       "url": "Imagenes\/logo-sm2.png"
     },
     {
-      "hash": "sha256-IwagogU9n327GMlpr6xLIUqdQUSfid85FuJJZKxbth4=",
-      "url": "Imagenes\/simon.png"
+      "hash": "sha256-mga\/NjRvEoqZ2pMvjrgl65RAlDa+POCN5NmRwJKyBE0=",
+      "url": "Imagenes\/LogoCreceArroz.png"
+    },
+    {
+      "hash": "sha256-H1Kho7Qa0NH7+UuT7g7XqugU1yMu5ZYD2GNCGDg6IhE=",
+      "url": "Imagenes\/logosimon.png"
+    },
+    {
+      "hash": "sha256-fscSu8+Tc8Uy9eSqshz5DHfe6sMdBVouxUZFFcNv44s=",
+      "url": "Imagenes\/LogoSimon(1).png"
     },
     {
       "hash": "sha256-VhHKUPf4XxkjClA95dsQzaxu\/F5pT90ggbjeNT3AfOc=",
@@ -425,7 +421,11 @@ self.assetsManifest = {
       "url": "Imagenes\/simon-tutor.gif"
     },
     {
-      "hash": "sha256-SDtGecDbAwbc2EcbzhCIffW56Ep0T3lrO0UwOLPtQc4=",
+      "hash": "sha256-IwagogU9n327GMlpr6xLIUqdQUSfid85FuJJZKxbth4=",
+      "url": "Imagenes\/simon.png"
+    },
+    {
+      "hash": "sha256-teLpQGgk8zh3eNm0JXR\/7uXugZQLbwLj124yJbCnVvo=",
       "url": "index.html"
     },
     {
@@ -533,7 +533,7 @@ self.assetsManifest = {
       "url": "js\/oppVentas.js"
     },
     {
-      "hash": "sha256-Edc93Vg5020dv+hXrMSXSwOUHO\/8E0VJWwtLazZ8UYw=",
+      "hash": "sha256-HlBAbJMKHAqC0NcZDuA3S5NOEEi3c9Jb4VtFKwmiwik=",
       "url": "js\/print.js"
     },
     {
@@ -565,6 +565,10 @@ self.assetsManifest = {
       "url": "js\/trnMapa.js"
     },
     {
+      "hash": "sha256-FHdGTLx5i0OXztkBo3GTOzRh6DeI9SPW4w4YyDalixE=",
+      "url": "js\/trnTorre.js"
+    },
+    {
       "hash": "sha256-LZwR\/jqFFOAKSHtON0xlLYtSkRe2e9bFoBhfrOc\/3Pc=",
       "url": "js\/ventanaFlotante.js"
     },
@@ -585,17 +589,17 @@ self.assetsManifest = {
       "url": "lib\/xlsx\/xlsx.full.min.js"
     },
     {
-      "hash": "sha256-wGh\/cF3QEhY03wIcYSFKMEw6oeaCdsK8sqasms1REk4=",
-      "url": "manifest.webmanifest"
-    },
-    {
       "hash": "sha256-Y3j9JluobN4c4s48VSulQyUJoR82Xh1vcBy32NOllhk=",
       "url": "manifest-fitness.webmanifest"
+    },
+    {
+      "hash": "sha256-wGh\/cF3QEhY03wIcYSFKMEw6oeaCdsK8sqasms1REk4=",
+      "url": "manifest.webmanifest"
     },
     {
       "hash": "sha256-4CcnBRxox7QRiz4bwzI08xSAEiMe3TwSeEXdlSX6fOs=",
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "SsGSzlOx"
+  "version": "52uTgizw"
 };

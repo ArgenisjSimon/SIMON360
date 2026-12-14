@@ -103,7 +103,13 @@ window.simonPrint.printReporte = function (elementId, titulo, orientacion) {
 // reportes armados con clases de Tailwind se ven igual que en pantalla, con
 // sus variantes print:. Sale siempre en modo claro (el iframe no tiene la
 // clase "dark").
-window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion) {
+//
+// `ajustarAncho` (opcional, true): si el reporte mide mas que el ancho util de
+// la hoja, se reduce (zoom) hasta que entre, en vez de salir cortado a la
+// derecha (Resumen arrime nucleo de Don Nacho, 11DIC2026). El ancho util se
+// mide con Carta, la hoja mas angosta de las dos que se usan: en A4 sobra
+// margen. Sin el parametro, todo queda como siempre.
+window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion, ajustarAncho) {
     var el = document.getElementById(elementId);
     if (!el) return;
 
@@ -135,7 +141,15 @@ window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion) {
             if (hoja.disabled) return '';
             var media = hoja.media && hoja.media.mediaText ? ' media="' + hoja.media.mediaText + '"' : '';
             try {
-                var reglas = Array.from(hoja.cssRules).map(function (r) { return r.cssText; }).join('\n');
+                var reglas = Array.from(hoja.cssRules).map(function (r) {
+                    var t = r.cssText;
+                    // Con ajustarAncho se mide el reporte en el marco ANTES de
+                    // imprimir, y ahi el medio es "screen": las variantes
+                    // print: de Tailwind no valdrian y la medida saldria de mas.
+                    // Este marco solo existe para imprimir: que valgan siempre.
+                    if (ajustarAncho && /^@media print\s*\{/i.test(t)) t = t.replace(/^@media print/i, '@media all');
+                    return t;
+                }).join('\n');
                 return '<style' + media + '>' + reglas + '</style>';
             } catch (e) {
                 return hoja.href ? '<link rel="stylesheet" href="' + hoja.href + '"' + media + '>' : '';
@@ -160,9 +174,17 @@ window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion) {
         + el.outerHTML
         + '</body></html>';
 
+    // Ancho util de Carta menos los 8 mm de margen por lado, en px CSS (96/in):
+    // horizontal 279,4-16 = 263,4 mm; vertical 215,9-16 = 199,9 mm.
+    var anchoUtil = horizontal ? 995 : 755;
+
     var marco = document.createElement('iframe');
     marco.setAttribute('aria-hidden', 'true');
-    marco.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden;';
+    // Para medir hace falta que el marco tenga el ancho de la hoja; con 0 px
+    // todo "desborda". Se deja fuera de la pantalla, igual de invisible.
+    marco.style.cssText = ajustarAncho
+        ? 'position:fixed;left:-20000px;top:0;width:' + anchoUtil + 'px;height:600px;border:0;visibility:hidden;'
+        : 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden;';
     document.body.appendChild(marco);
     var win = marco.contentWindow;
     win.document.open();
@@ -173,6 +195,15 @@ window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion) {
     function imprimir() {
         if (impreso) return;
         impreso = true;
+        if (ajustarAncho) {
+            try {
+                var doc = win.document;
+                var ancho = Math.max(doc.documentElement.scrollWidth, doc.body.scrollWidth);
+                if (ancho > anchoUtil) {
+                    doc.documentElement.style.zoom = (anchoUtil / ancho).toFixed(3);
+                }
+            } catch (e) { /* si no se puede medir, sale como siempre */ }
+        }
         try { win.focus(); win.print(); }
         catch (e) { alert('No se pudo imprimir: ' + (e && e.message ? e.message : e)); }
         setTimeout(function () { if (marco.parentNode) marco.parentNode.removeChild(marco); }, 60000);
