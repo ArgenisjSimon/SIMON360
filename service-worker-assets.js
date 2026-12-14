@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-XMKvmCHyAHhrb99EG898LZb\/FjwFUmTDIJD91BILG\/c=",
+      "hash": "sha256-b3DLrDs87Mc2eYeKqqKPDZ4O78oSch+1UsNhO1BWPH8=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-0Eyk0RiD9YCAiEt7rwpUWIHB+FzlFz0Z\/caCyubBVec=",
+      "hash": "sha256-NWpiyC+d7vO9w3Cs90dwus6Kuje4IKfTdl4S7\/C9nKU=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -357,7 +357,7 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-eGPUEziqmQUbRxQ3UupPe0swbt\/JkQdDZlxGCds5gvs=",
+      "hash": "sha256-kaDnObLSthbo6+5dHgnOmFsfKKtGRioyE6eZ8HtS93A=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -601,5 +601,5 @@ self.assetsManifest = {
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "52uTgizw"
+  "version": "6r5WzUpy"
 };
