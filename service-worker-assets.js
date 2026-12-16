@@ -301,7 +301,7 @@ self.assetsManifest = {
       "url": "appsettings.Development.json"
     },
     {
-      "hash": "sha256-UUyIX9vIcI1A3LFVLaHVvWWxw3\/N5M5jFsuMtj8n0F4=",
+      "hash": "sha256-tchMGquzGVtLZQTHKTbNHhzujcIzW\/E0W+Bh9PBMKdg=",
       "url": "appsettings.json"
     },
     {
