@@ -1,4 +1,4 @@
-﻿self.assetsManifest = {
+self.assetsManifest = {
   "assets": [
     {
       "hash": "sha256-gvHfnndfEu1tRf0rFb5988rWq7ITIotOaE8+AMbKYbc=",
@@ -25,7 +25,7 @@
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-c5d8KAU89uUa+LW9jXWiLVALvWbYYKUbOlTP7AMyDGM=",
+      "hash": "sha256-rEHoBQpFcCmEnUKb0fvSdl+PA\/iC\/WB6k9kpghU96sk=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-x\/l0nBfze\/I8JjTE7\/YGtJYeq1LAMSSGVsXSEZIkMr0=",
+      "hash": "sha256-wGSUj+\/A0iJmDpTgrjXdtVKx5feRMxM0Q+rJYCgq3hY=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -201,7 +201,7 @@
       "url": "_framework\/System.Linq.Expressions.wasm"
     },
     {
-      "hash": "sha256-d9gVt0qFdn735LB0GybnlbMSGGi+ArdmHduGfsoKNuo=",
+      "hash": "sha256-HFQZS8ZtBqFVAxOgOTmBeBxdeH5yXKZgkSHwR\/QXNQM=",
       "url": "_framework\/System.Linq.wasm"
     },
     {
@@ -357,7 +357,7 @@
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-03l1N1OXe7nWYRz9mOXN2ioo\/KsfI9zM\/csPDd2KlHE=",
+      "hash": "sha256-Lp4raHbwu3YXos+28H3yoftpz2NcdCrtE9xT7eIh684=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -533,7 +533,7 @@
       "url": "js\/oppVentas.js"
     },
     {
-      "hash": "sha256-HlBAbJMKHAqC0NcZDuA3S5NOEEi3c9Jb4VtFKwmiwik=",
+      "hash": "sha256-+DkgXuk5dqlWN2641Gxs3XZ57nbYHYGw4uMDYJdiVEM=",
       "url": "js\/print.js"
     },
     {
@@ -601,5 +601,5 @@
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "KVr+t89L"
+  "version": "vKU5oQ+x"
 };

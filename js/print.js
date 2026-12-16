@@ -109,7 +109,10 @@ window.simonPrint.printReporte = function (elementId, titulo, orientacion) {
 // derecha (Resumen arrime nucleo de Don Nacho, 11DIC2026). El ancho util se
 // mide con Carta, la hoja mas angosta de las dos que se usan: en A4 sobra
 // margen. Sin el parametro, todo queda como siempre.
-window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion, ajustarAncho) {
+// unaHoja (16DIC2026, Resumen de produccion: "trata de que salga en una misma
+// hoja"): ademas del ancho, achica hasta que el alto entre en UNA hoja. Va con
+// ajustarAncho (es el que mide). Opcional: los demas llamados no cambian.
+window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion, ajustarAncho, unaHoja) {
     var el = document.getElementById(elementId);
     if (!el) return;
 
@@ -199,8 +202,17 @@ window.simonPrint.imprimirElemento = function (elementId, titulo, orientacion, a
             try {
                 var doc = win.document;
                 var ancho = Math.max(doc.documentElement.scrollWidth, doc.body.scrollWidth);
-                if (ancho > anchoUtil) {
-                    doc.documentElement.style.zoom = (anchoUtil / ancho).toFixed(3);
+                var zoom = ancho > anchoUtil ? anchoUtil / ancho : 1;
+                if (unaHoja) {
+                    // Alto util de Carta menos los margenes, con 2% de holgura
+                    // para que el redondeo del navegador no mande una linea a
+                    // la hoja 2. Se mide sin zoom: el alto crece con el ancho.
+                    var altoUtil = (horizontal ? 755 : 995) * 0.98;
+                    var alto = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight);
+                    if (alto * zoom > altoUtil) zoom = altoUtil / alto;
+                }
+                if (zoom < 1) {
+                    doc.documentElement.style.zoom = zoom.toFixed(3);
                 }
             } catch (e) { /* si no se puede medir, sale como siempre */ }
         }
