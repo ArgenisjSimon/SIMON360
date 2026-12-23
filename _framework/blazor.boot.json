@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "SIMON_WEB_360",
   "resources": {
-    "hash": "sha256-4ltfUkV/1ZlS9j+aM6snartzChuHFDq9bORxrQLENVo=",
+    "hash": "sha256-ZUSroxL5jeXwDSQ3hvDUga5e+WyWO02On2XmuX0Kgt8=",
     "jsModuleNative": {
       "dotnet.native.8.0.34.iovo5jrt5y.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -9,7 +9,7 @@
       "dotnet.runtime.8.0.34.4zs15k2l72.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-nuafJqZB4VQTUYFCIRJ7Km/BqoRcArOifoPpa1cW/Mk="
+      "dotnet.native.wasm": "sha256-Eofly44dOWyqm38tXM2+LqiuBkNn/1PBVC2DqWqZYkI="
     },
     "icu": {
       "icudt.dat": "sha256-tO5O5YzMTVSaKBboxAqezOQL9ewmupzV2JrB5Rkc8a4="
@@ -44,7 +44,7 @@
       "Microsoft.Extensions.Primitives.wasm": "sha256-06S5VedjumzYQh0a2LXtxGJMF+unjR3HnNt11RZBIFs=",
       "Microsoft.JSInterop.wasm": "sha256-VpUTT/sDBThdnGUSBDwqipGoxwxTqS321OVmSq3tIxc=",
       "Microsoft.JSInterop.WebAssembly.wasm": "sha256-1RU3QxK6cl9SuFE8eHdLid3P8O0LfOJRvWRfXJFBsG0=",
-      "SIMON_WEB_360.wasm": "sha256-ksno5axWWCf8rlI3XftAjZb+EhswGIPh4mhh+XQUCfw=",
+      "SIMON_WEB_360.wasm": "sha256-Pb914eTzAxXQrol+VuzWtsxv6zq6pVfSJ70/GSgE3pM=",
       "System.Collections.Concurrent.wasm": "sha256-pP6Uyn8ukjRtGZWuGnuVL1Z2JEpKrS67yT69Je2yqtU=",
       "System.Collections.NonGeneric.wasm": "sha256-RyDMv9ZDMPug24LdGZGls17tXKJktIPGn2cvUe7yRpc=",
       "System.Collections.Specialized.wasm": "sha256-K8nEh1LxUEOz7DpUVF+1G65E4JXCcXFuq6dK9qgWrEU=",
@@ -58,7 +58,7 @@
       "System.IO.Compression.wasm": "sha256-6iiPyxmxGcAV4i5M8GuWo9OtyGpzdeeV75Je/qydLsM=",
       "System.IO.Pipelines.wasm": "sha256-jEAPDjR6QWGBc/MngbONw7juB7dFacd/TQwxsol88RU=",
       "System.Linq.Expressions.wasm": "sha256-9SjJkOXUe+FlJMDtG67a1Fkxj8LbAKHQV6U1h2giRLo=",
-      "System.Linq.wasm": "sha256-HFQZS8ZtBqFVAxOgOTmBeBxdeH5yXKZgkSHwR/QXNQM=",
+      "System.Linq.wasm": "sha256-0KH4yvWy5Eu5ia/ZfP73KfRRnPwRkmzYEeyNjI41vxQ=",
       "System.Memory.wasm": "sha256-/jXS2QWtk1Sk7dlxYzNNelyP/R4gwR81u2YP19ARGeg=",
       "System.Net.Http.Json.wasm": "sha256-wqNVf9q+FZNpVD8bD3mOK3OG6ppySSdkweT8nbRr9/Q=",
       "System.Net.Http.wasm": "sha256-1gKmvnBvJJcZbdYS+vBBs21wF6UNNbUFpC9j26G38uI=",

@@ -5,7 +5,7 @@ self.assetsManifest = {
       "url": "_framework\/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-WyLhDZuJ5l5TdeWeeY4GFb0DBy7HFzdningJZe48EFY=",
+      "hash": "sha256-Y5af7Qz2WupulSnbr0lT76YN+sSfhie94DMC3eCJmp0=",
       "url": "_framework\/dotnet.js"
     },
     {
@@ -13,7 +13,7 @@ self.assetsManifest = {
       "url": "_framework\/dotnet.native.8.0.34.iovo5jrt5y.js"
     },
     {
-      "hash": "sha256-nuafJqZB4VQTUYFCIRJ7Km\/BqoRcArOifoPpa1cW\/Mk=",
+      "hash": "sha256-Eofly44dOWyqm38tXM2+LqiuBkNn\/1PBVC2DqWqZYkI=",
       "url": "_framework\/dotnet.native.wasm"
     },
     {
@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-mOeVz7wBYzwDdxh\/xCNFz+g5ejucfyGdcgUQOiIXsF8=",
+      "hash": "sha256-LN+yiowp+pu8eDtCIztuqHCV15HWMSjcfyES6VJXjXQ=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-ksno5axWWCf8rlI3XftAjZb+EhswGIPh4mhh+XQUCfw=",
+      "hash": "sha256-Pb914eTzAxXQrol+VuzWtsxv6zq6pVfSJ70\/GSgE3pM=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -201,7 +201,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Linq.Expressions.wasm"
     },
     {
-      "hash": "sha256-HFQZS8ZtBqFVAxOgOTmBeBxdeH5yXKZgkSHwR\/QXNQM=",
+      "hash": "sha256-0KH4yvWy5Eu5ia\/ZfP73KfRRnPwRkmzYEeyNjI41vxQ=",
       "url": "_framework\/System.Linq.wasm"
     },
     {
@@ -357,7 +357,7 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-XLPadYglMtuGEZn6ehdBr7dkmwBgvJ6jPAiUe7Sru1Y=",
+      "hash": "sha256-pPVU2aZVQIidi0orApH4BY75hYXDz6vhNjjOD2m4We8=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -481,7 +481,7 @@ self.assetsManifest = {
       "url": "js\/leafletMap.js"
     },
     {
-      "hash": "sha256-0v9Y3eUwW5a\/EmfBjV4Tb1K9YPD9mM\/WsRtRrMEpfeY=",
+      "hash": "sha256-XS7VUgL63bUDuZLNvevsCOMMGCYjT8sy2GHIuooxKZs=",
       "url": "js\/loginFondo.js"
     },
     {
@@ -601,5 +601,5 @@ self.assetsManifest = {
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "w\/kWmtm4"
+  "version": "M+3wPq4X"
 };
