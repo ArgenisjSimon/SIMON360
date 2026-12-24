@@ -126,6 +126,7 @@ window.dictado = (function () {
             if (completo === estado.ultimoEmitido && !provisorio && !estado.habiaProvisorio) return;
             estado.ultimoEmitido = completo;
             estado.habiaProvisorio = !!provisorio;
+            estado.provisorio = provisorio;
 
             // El texto completo pisa el informe dictado; lo provisorio solo se
             // muestra en gris y se reemplaza en la siguiente pasada.
@@ -156,7 +157,7 @@ window.dictado = (function () {
 
         estado = {
             modo: 'envivo', ref: dotnetRef, rec: rec, detenido: false,
-            textoFijo: '', sesionFinal: '', ultimoEmitido: '', habiaProvisorio: false
+            textoFijo: '', sesionFinal: '', ultimoEmitido: '', habiaProvisorio: false, provisorio: ''
         };
         rec.start();
         return 'envivo';
@@ -199,8 +200,17 @@ window.dictado = (function () {
         s.detenido = true;
 
         if (s.modo === 'envivo') {
-            try { s.rec.stop(); } catch { /* ya detenido */ }
-            estado = null;
+            // stop() no es inmediato: el motor todavía entrega lo último que oyó.
+            // Se lo espera (con tope), y lo que haya quedado sin confirmar se da
+            // por dicho. Antes se soltaba en el acto y se perdían esas palabras.
+            await new Promise((listo) => {
+                const tope = setTimeout(listo, 1500);
+                s.rec.onend = () => { clearTimeout(tope); listo(); };
+                try { s.rec.stop(); } catch { clearTimeout(tope); listo(); }
+            });
+            if (estado === s) estado = null;
+            const completo = _fundir(_fundir(s.textoFijo, s.sesionFinal), s.provisorio);
+            if (completo) { try { await s.ref.invokeMethodAsync('OnDictado', completo, ''); } catch { /* la pantalla ya se cerró */ } }
             return null;
         }
 

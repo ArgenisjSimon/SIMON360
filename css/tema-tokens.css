@@ -377,7 +377,49 @@
   --c-noche-600: 24 24 27;     /* #18181B — bordes / superficies */
   --c-noche-500: 37 37 40;     /* #252528                        */
   --c-noche-400: 59 57 57;     /* #3B3939 — el mas claro de los oscuros */
+
+  /* borde  ← el marco de tarjetas y secciones (21DIC2026, pedido de Javier)
+     Con gray-200 (#e5e7eb) sobre blanco el marco no se veía: la pantalla
+     quedaba toda blanca y parecía que todo pertenecía a todo. El borde
+     tiene su propio rol para subirle el tono SIN oscurecer los rellenos
+     bg-gray-200 (insignias, barras), que comparten la escala neutral.
+
+     DERIVA DEL TEMA (revisión de Argenis, PR #291): el borde es un gris, así
+     que cuelga de la escala neutral. Acá queda el valor EXACTO que eligió
+     Javier para los grises de fábrica; cuando una empresa trae grises
+     propios, tema.js (bordesDesdeNeutral) escribe --c-borde y
+     --c-borde-suave mezclando sus neutral-300/400 y 200/300 con los pesos
+     que, sobre los de fábrica, dan este mismo tono. Se eligió eso y no un
+     color-mix() acá porque color-mix sobre la rampa de Tailwind no da
+     #bcc2cc exacto (sale ~#bcc1c9) y la regla 1 pide no mover el default.
+     Una empresa también lo puede pisar a mano (roles planos 'borde' y
+     'borde-suave').
+
+     Se usa con las clases border-borde, border-borde-suave y divide-borde
+     (tailwind.config.js) — por ahora en Nómina y Asistencia. Las reglas
+     que lo aplicaban a TODOS los border-gray-200/100 de la app salieron a
+     un PR aparte: ver .ai/PROPUESTA_Borde_Global.md. */
+  --c-borde: 188 194 204;        /* #bcc2cc — border-gray-200 en modo claro */
+  --c-borde-suave: 215 219 226;  /* #d7dbe2 — border-gray-100 (renglones)   */
 }
+
+/* La rejilla de las tablas de montos (21DIC2026, pedido de Javier para Nómina
+   y Asistencia): una línea entre cada fila Y entre cada columna, todas del
+   tono «borde». La línea va en la CELDA y no en el <tr>: una columna fija
+   (sticky) con fondo tapaba la del renglón y unas se veían y otras no.
+   Uso: <table class="tabla-rejilla ...">. */
+html .tabla-rejilla :is(th, td) {
+  border-bottom: 1px solid rgb(var(--c-borde));
+}
+html .tabla-rejilla :is(th, td) + :is(th, td) {
+  border-left: 1px solid rgb(var(--c-borde));
+}
+html.dark .tabla-rejilla :is(th, td) { border-color: rgb(var(--c-neutral-700)); }
+
+/* Encabezado y totales fijos (sticky): con border-collapse la línea del borde
+   no viaja con la celda al desplazar, así que se dibuja como sombra. */
+html .tabla-rejilla thead.sticky th { box-shadow: inset 0 -1px 0 rgb(var(--c-borde)); }
+html .tabla-rejilla tfoot.sticky td { box-shadow: inset 0 2px 0 rgb(var(--c-borde)); }
 
 /* ── El chrome en modo oscuro ──────────────────────────────────────────
    Los roles del rail necesitan un valor propio de noche. Antes esto lo

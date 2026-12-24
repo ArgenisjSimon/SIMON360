@@ -224,6 +224,17 @@
     // 'nearest': si ya se ve, no mueve nada; solo corre la lista lo justo.
     window.verEnLista = (id) => { document.getElementById(id)?.scrollIntoView({ block: 'nearest' }); };
 
+    // Nómina · «Ir a concepto»: corre SOLO el contenedor de la tabla, en horizontal, hasta dejar la columna
+    // pegada a la primera (que es fija). scrollIntoView la dejaría tapada detrás del nombre del trabajador.
+    window.irAColumna = (idTabla, idColumna) => {
+        const caja = document.getElementById(idTabla);
+        const col  = document.getElementById(idColumna);
+        if (!caja || !col) return;
+        const fija = caja.querySelector('th')?.offsetWidth || 0;
+        const x = col.getBoundingClientRect().left - caja.getBoundingClientRect().left + caja.scrollLeft;
+        caja.scrollTo({ left: Math.max(0, x - fija - 8), behavior: 'smooth' });
+    };
+
     // Abre un documento HTML en una ventana aparte (lista de picking de la ODP) para imprimirlo sin el menú ni la página detrás.
     window.oppAbrirImpresion = (html) => {
         const w = window.open('', '_blank');

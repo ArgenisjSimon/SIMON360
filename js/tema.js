@@ -47,7 +47,24 @@ window.tema = (function () {
     var PLANOS = ['surface', 'ink-max',
                   'rail', 'rail-ink', 'rail-ink-soft', 'rail-hover', 'topbar', 'marca',
                   'rail-crit', 'rail-crit-wash',
-                  'lote', 'lote-borde'];
+                  'lote', 'lote-borde',
+                  'borde', 'borde-suave'];
+
+    // El borde de marcos y renglones (--c-borde, ver css/tema-tokens.css)
+    // cuelga de la escala neutral: si la empresa trae grises propios y no
+    // pidio un borde aparte, se deriva de sus grises. Los pesos salen del
+    // default: con los grises de fabrica dan ~#bcc2cc y ~#d7dbe2, que es lo
+    // que eligio Javier. Sin grises propios no se escribe nada y queda el
+    // valor exacto de tema-tokens.css.
+    //     borde       = neutral-300 llevado un 38 % hacia neutral-400
+    //     borde-suave = neutral-200 llevado un 65 % hacia neutral-300
+    function bordesDesdeNeutral(neutral) {
+        if (!neutral || !neutral[200] || !neutral[300] || !neutral[400]) return [];
+        return [
+            '--c-borde:' + mezclar(neutral[300], neutral[400], .38).join(' '),
+            '--c-borde-suave:' + mezclar(neutral[200], neutral[300], .65).join(' ')
+        ];
+    }
 
     // ── Utilidades de color ──────────────────────────────────
     function aRgb(hex) {
@@ -139,6 +156,10 @@ window.tema = (function () {
                 var n = niveles[i];
                 if (escala[n]) lineas.push('--c-' + rol + '-' + n + ':' + escala[n].join(' '));
             }
+
+            // Grises propios sin borde propio: el borde sale de ellos.
+            if (rol === 'neutral' && !paleta.borde && !paleta['borde-suave'])
+                lineas = lineas.concat(bordesDesdeNeutral(escala));
         }
 
         return lineas.join(';');

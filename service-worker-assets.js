@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-veAtUkRY6vONXIpL7K2EsJC9Ebw4\/ETauQjvYikuA78=",
+      "hash": "sha256-AIlN9xlWxccSDK\/TBZqL49QKxqFPjOoNHP0SJzTLS28=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -33,11 +33,11 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.AspNetCore.Components.Forms.wasm"
     },
     {
-      "hash": "sha256-ZSN9G5E68hNKs6cBbdFsrcmCqhjJ+Mqenm1JI1Qtz5o=",
+      "hash": "sha256-EsWK\/qqqkyKZhzt9WeIz8iBviMbpFTELTAh9NxnFBqo=",
       "url": "_framework\/Microsoft.AspNetCore.Components.wasm"
     },
     {
-      "hash": "sha256-+a3vuKDVEYsW0mHYDcTihKYm6gMfunxPPVe98uQdO6s=",
+      "hash": "sha256-C13n5EK\/9wF6Zw1UjKD58T9BRTTRmPtxD4tLpkHAQAw=",
       "url": "_framework\/Microsoft.AspNetCore.Components.Web.wasm"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-QxghNah6PPl1GvxC09uCkn+jpH0iW0Y04FuzrG027mo=",
+      "hash": "sha256-qA8+EnNyQXUF43BatKppD\/HfxztWX6Czm\/V4gpqWZMI=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -201,7 +201,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Linq.Expressions.wasm"
     },
     {
-      "hash": "sha256-0KH4yvWy5Eu5ia\/ZfP73KfRRnPwRkmzYEeyNjI41vxQ=",
+      "hash": "sha256-4E6IL7ayT\/2amOcH4qeqsQxyLf\/AJLJ\/3Mtt5yy67n8=",
       "url": "_framework\/System.Linq.wasm"
     },
     {
@@ -241,7 +241,7 @@ self.assetsManifest = {
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-6QSfswIogDGLJ+hOPtbms2Zdw3sQMjskM0g8PBIGdwI=",
+      "hash": "sha256-6TdlPG+TKjcgtgB1kOIt5b1o59tSzyRWPcAJs1egHyk=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
@@ -273,7 +273,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Text.Encodings.Web.wasm"
     },
     {
-      "hash": "sha256-hYTOA9SpBuVrs9ycs4vE28rXjAnsrWbzNZJI7EbLrXo=",
+      "hash": "sha256-a8wr66+zfgc0XJBp\/hnPfPINB9zSps8qNCCrjOJt\/WA=",
       "url": "_framework\/System.Text.Json.wasm"
     },
     {
@@ -357,11 +357,11 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-9gModfwFKtSgnI41lIYn7jhsbKcivRy248JKYzUFM3E=",
+      "hash": "sha256-1bHR68GI+BD91OEM0YyMFV\/q1caqYJ1WH1AOZp7vyvI=",
       "url": "css\/tailwind.build.css"
     },
     {
-      "hash": "sha256-Zgi+NQ6fRN9fKxkp\/aht\/EDPevbe4PzkkdrRqbzWoe4=",
+      "hash": "sha256-SG\/jzPBj6guI\/Ef12AoCLJMH\/6GvtlmqvWDzVOm2qO4=",
       "url": "css\/tema-tokens.css"
     },
     {
@@ -425,8 +425,12 @@ self.assetsManifest = {
       "url": "Imagenes\/simon.png"
     },
     {
-      "hash": "sha256-teLpQGgk8zh3eNm0JXR\/7uXugZQLbwLj124yJbCnVvo=",
+      "hash": "sha256-VZfOIqRT55lxAVNGcw9zwRPJiIGm3Psg9kJfBXFLixE=",
       "url": "index.html"
+    },
+    {
+      "hash": "sha256-T8Z1GtRp70tBYVzEfF6u6O0IYH4UhmGXdLDLK2LrAfY=",
+      "url": "js\/abrirApp.js"
     },
     {
       "hash": "sha256-tKcuyIQgQsBRYonmvxUZsfpu9szzI2caSAN5RRqfSq4=",
@@ -449,7 +453,7 @@ self.assetsManifest = {
       "url": "js\/deviceInfo.js"
     },
     {
-      "hash": "sha256-STxJxQurNUkwoZD\/yBmA5fE+472Or2iLBssnOcQpPKk=",
+      "hash": "sha256-vLymmbDzKbsTvHINTpEobg7SrugGtPPUtqB9W0bcmKg=",
       "url": "js\/dictado.js"
     },
     {
@@ -461,7 +465,7 @@ self.assetsManifest = {
       "url": "js\/fitnessDictado.js"
     },
     {
-      "hash": "sha256-U8Yz8mwG3uO6jjcGJwZrLX4664C5DXGYwJVtgUdO2XM=",
+      "hash": "sha256-qGkRy9+jQWi1RISSb4p4j3vr1pP19hm6YRYLLsciRz0=",
       "url": "js\/front.js"
     },
     {
@@ -553,7 +557,7 @@ self.assetsManifest = {
       "url": "js\/rutaSeguraMapa.js"
     },
     {
-      "hash": "sha256-GMHZyMeNwwEVLcnhJ9mU6\/PsnZsn1lHcz3RFMIwwgcM=",
+      "hash": "sha256-S7+3g8OxXgw4rs5d3I75jcNQdUMzkcdtI\/XNQzH4yp4=",
       "url": "js\/tema.js"
     },
     {
@@ -601,5 +605,5 @@ self.assetsManifest = {
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "9WB52VX0"
+  "version": "Bpm4Jei+"
 };
