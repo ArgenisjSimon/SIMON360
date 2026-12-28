@@ -5,7 +5,7 @@ self.assetsManifest = {
       "url": "_framework\/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-Y5af7Qz2WupulSnbr0lT76YN+sSfhie94DMC3eCJmp0=",
+      "hash": "sha256-WyLhDZuJ5l5TdeWeeY4GFb0DBy7HFzdningJZe48EFY=",
       "url": "_framework\/dotnet.js"
     },
     {
@@ -13,7 +13,7 @@ self.assetsManifest = {
       "url": "_framework\/dotnet.native.8.0.34.iovo5jrt5y.js"
     },
     {
-      "hash": "sha256-Eofly44dOWyqm38tXM2+LqiuBkNn\/1PBVC2DqWqZYkI=",
+      "hash": "sha256-nuafJqZB4VQTUYFCIRJ7Km\/BqoRcArOifoPpa1cW\/Mk=",
       "url": "_framework\/dotnet.native.wasm"
     },
     {
@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-AIlN9xlWxccSDK\/TBZqL49QKxqFPjOoNHP0SJzTLS28=",
+      "hash": "sha256-p55nRxKVepFEXjVYkd0ZI0x6pixS3SBY2SH4Iy\/XQVo=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-qA8+EnNyQXUF43BatKppD\/HfxztWX6Czm\/V4gpqWZMI=",
+      "hash": "sha256-0+EqKlZxXJdRPCv\/PbBAzITO4fmOYo9igc\/5FC42MqQ=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -241,11 +241,11 @@ self.assetsManifest = {
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-6TdlPG+TKjcgtgB1kOIt5b1o59tSzyRWPcAJs1egHyk=",
+      "hash": "sha256-az5tQijvcRCA79OWQN9ev\/hQo\/7e\/iej2f0TaN\/SMzo=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
-      "hash": "sha256-lVcIUrPgNbaLTNDK+vsdFfHvDhDTcArxguqtBZhTE4o=",
+      "hash": "sha256-DgEQ\/kPNkRjHsLzrmIIHz7o07uiGSOpBJPZdky9RlHc=",
       "url": "_framework\/System.Private.Uri.wasm"
     },
     {
@@ -257,7 +257,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-rlI7ArcUW\/SOXRhFBlCyNDvkqjz2KNjsL6nTmXCBq2g=",
+      "hash": "sha256-vvWhm\/CNd1Vcv8PhdUnisPN3MuYJwFtgH4Hu2uh78jY=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -357,7 +357,7 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-1bHR68GI+BD91OEM0YyMFV\/q1caqYJ1WH1AOZp7vyvI=",
+      "hash": "sha256-8Dj5wEui78Mu8nZf\/7qrqzj+qYNQ\/sNJybsbWYkweBA=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -485,7 +485,7 @@ self.assetsManifest = {
       "url": "js\/leafletMap.js"
     },
     {
-      "hash": "sha256-XS7VUgL63bUDuZLNvevsCOMMGCYjT8sy2GHIuooxKZs=",
+      "hash": "sha256-0v9Y3eUwW5a\/EmfBjV4Tb1K9YPD9mM\/WsRtRrMEpfeY=",
       "url": "js\/loginFondo.js"
     },
     {
@@ -605,5 +605,5 @@ self.assetsManifest = {
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "Bpm4Jei+"
+  "version": "CWgfOxNt"
 };

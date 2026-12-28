@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "SIMON_WEB_360",
   "resources": {
-    "hash": "sha256-FZ0+oqNAQgHt4VebEHxMhNK8r50anp4vCTCm4KEh7I4=",
+    "hash": "sha256-gfrbfMsNyWNxHb9fzKl+tk9rANi3tezxIPFxJJfkBbY=",
     "jsModuleNative": {
       "dotnet.native.8.0.34.iovo5jrt5y.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -9,7 +9,7 @@
       "dotnet.runtime.8.0.34.4zs15k2l72.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-Eofly44dOWyqm38tXM2+LqiuBkNn/1PBVC2DqWqZYkI="
+      "dotnet.native.wasm": "sha256-nuafJqZB4VQTUYFCIRJ7Km/BqoRcArOifoPpa1cW/Mk="
     },
     "icu": {
       "icudt.dat": "sha256-tO5O5YzMTVSaKBboxAqezOQL9ewmupzV2JrB5Rkc8a4="
@@ -44,7 +44,7 @@
       "Microsoft.Extensions.Primitives.wasm": "sha256-06S5VedjumzYQh0a2LXtxGJMF+unjR3HnNt11RZBIFs=",
       "Microsoft.JSInterop.wasm": "sha256-VpUTT/sDBThdnGUSBDwqipGoxwxTqS321OVmSq3tIxc=",
       "Microsoft.JSInterop.WebAssembly.wasm": "sha256-1RU3QxK6cl9SuFE8eHdLid3P8O0LfOJRvWRfXJFBsG0=",
-      "SIMON_WEB_360.wasm": "sha256-qA8+EnNyQXUF43BatKppD/HfxztWX6Czm/V4gpqWZMI=",
+      "SIMON_WEB_360.wasm": "sha256-0+EqKlZxXJdRPCv/PbBAzITO4fmOYo9igc/5FC42MqQ=",
       "System.Collections.Concurrent.wasm": "sha256-pP6Uyn8ukjRtGZWuGnuVL1Z2JEpKrS67yT69Je2yqtU=",
       "System.Collections.NonGeneric.wasm": "sha256-RyDMv9ZDMPug24LdGZGls17tXKJktIPGn2cvUe7yRpc=",
       "System.Collections.Specialized.wasm": "sha256-K8nEh1LxUEOz7DpUVF+1G65E4JXCcXFuq6dK9qgWrEU=",
@@ -68,11 +68,11 @@
       "System.Net.WebSockets.Client.wasm": "sha256-g008JN9I2Wa+Up6/jiHY/4d3b6CHWXE3eCT3kvkLLzs=",
       "System.Net.WebSockets.wasm": "sha256-+r1L8Lb9hFC7Sb4zTDabhSiV+LoxaTXKBMXCNZ4DKZE=",
       "System.ObjectModel.wasm": "sha256-6M35UtWhRCiv7Titysuy05yU7kwU7Svwb/UFVnGKzoA=",
-      "System.Private.CoreLib.wasm": "sha256-6TdlPG+TKjcgtgB1kOIt5b1o59tSzyRWPcAJs1egHyk=",
-      "System.Private.Uri.wasm": "sha256-lVcIUrPgNbaLTNDK+vsdFfHvDhDTcArxguqtBZhTE4o=",
+      "System.Private.CoreLib.wasm": "sha256-az5tQijvcRCA79OWQN9ev/hQo/7e/iej2f0TaN/SMzo=",
+      "System.Private.Uri.wasm": "sha256-DgEQ/kPNkRjHsLzrmIIHz7o07uiGSOpBJPZdky9RlHc=",
       "System.Runtime.InteropServices.JavaScript.wasm": "sha256-R70oru+GW+LvsldEKdWsb8l9g3tvqI6UW6KnEOjUyTM=",
       "System.Runtime.Serialization.Primitives.wasm": "sha256-VwuX6B3NmK22dlEp4WRQX2cxck7o+mG/uyePgsCm7Jo=",
-      "System.Runtime.wasm": "sha256-rlI7ArcUW/SOXRhFBlCyNDvkqjz2KNjsL6nTmXCBq2g=",
+      "System.Runtime.wasm": "sha256-vvWhm/CNd1Vcv8PhdUnisPN3MuYJwFtgH4Hu2uh78jY=",
       "System.Security.Cryptography.wasm": "sha256-tYOqM/Pp/YOfNMxZyPpTYIhipwLmuzQ9sdlpczjy/lM=",
       "System.Text.Encoding.Extensions.wasm": "sha256-y0jWj0kM4HIPXit0H7MxkuNYZGp/XlcMBYr3I/KLlm0=",
       "System.Text.Encodings.Web.wasm": "sha256-zgcz4AMreY1o7vKu0p0zLtmeZORIF1+0RgPwAFrG5xk=",
