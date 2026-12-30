@@ -214,4 +214,4 @@ self.addEventListener('notificationclick', event => {
         })
     );
 });
-/* Manifest version: /IhgGaK7 */
+/* Manifest version: hnQAnQg3 */
