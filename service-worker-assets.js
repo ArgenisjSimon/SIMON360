@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-zpv\/JYCdOdGRkrCk49G0R+StzTUqRz0njjrCtPeovVo=",
+      "hash": "sha256-AhvKepd5VFQlyJ24U8\/TVta\/DszvjAc3r6xRrJF8vxg=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-Rbt5uAlwqKtzihxQXy5IHVHpazYG6G8gtP6WK9IEXio=",
+      "hash": "sha256-GeHQWNUhQ5UgEYwlyYtnHx8ruyuqmcF1I6+IVt14wTE=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -357,7 +357,7 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-FgSM5PuQqmnRubudiJXlnCzKhrZhUhY3\/8T1L5mSn7A=",
+      "hash": "sha256-2WqH6oeN333\/szSXukEdfKgv2lv\/LdOb4tCf3QT6HHI=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -425,7 +425,7 @@ self.assetsManifest = {
       "url": "Imagenes\/simon.png"
     },
     {
-      "hash": "sha256-VZfOIqRT55lxAVNGcw9zwRPJiIGm3Psg9kJfBXFLixE=",
+      "hash": "sha256-KiQBlS7BqXxmVLD4lrGOSiKU4qT4m9BmYT7lkP6mErM=",
       "url": "index.html"
     },
     {
@@ -453,7 +453,7 @@ self.assetsManifest = {
       "url": "js\/deviceInfo.js"
     },
     {
-      "hash": "sha256-vLymmbDzKbsTvHINTpEobg7SrugGtPPUtqB9W0bcmKg=",
+      "hash": "sha256-um5i+QmsYRbAPH57SPWPQMj3fxYNLl44em2xeC2wh4A=",
       "url": "js\/dictado.js"
     },
     {
@@ -605,5 +605,5 @@ self.assetsManifest = {
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "rtPu29zW"
+  "version": "jz13mNDb"
 };

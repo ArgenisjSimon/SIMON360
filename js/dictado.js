@@ -250,5 +250,14 @@ window.dictado = (function () {
         });
     }
 
-    return { disponible, iniciar, detener };
+    async function iniciarAudio() {
+        await detener();
+        return await _iniciarGrabacion(null);
+    }
+
+    async function detenerAudio() {
+        return await detener();
+    }
+
+    return { disponible, iniciar, detener, iniciarAudio, detenerAudio };
 })();
