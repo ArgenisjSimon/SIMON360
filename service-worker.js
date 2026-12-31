@@ -147,6 +147,18 @@ async function onFetch(event) {
         const request = shouldServeIndexHtml ? 'index.html' : event.request;
         const cache = await caches.open(cacheName);
         cachedResponse = await cache.match(request);
+
+        // index.html pide algunos scripts con version (js/dictado.js?v=2) y el
+        // precache los guarda sin ella, asi que match() no los encuentra: sin
+        // señal esos scripts no cargaban. Servir la copia del precache es
+        // correcto porque es de la MISMA publicacion que el index.html que la
+        // pide. Solo se quita un ?v= pelado y solo de archivos del manifiesto:
+        // cualquier otro parametro puede cambiar la respuesta y sigue a la red.
+        if (!cachedResponse) {
+            const sinVersion = event.request.url.replace(/\?v=[^&#]*$/, '');
+            if (sinVersion !== event.request.url && manifestUrlList.includes(sinVersion))
+                cachedResponse = await cache.match(sinVersion);
+        }
     }
 
     return cachedResponse || fetch(event.request);
@@ -214,4 +226,4 @@ self.addEventListener('notificationclick', event => {
         })
     );
 });
-/* Manifest version: jz13mNDb */
+/* Manifest version: glYyvD6O */
