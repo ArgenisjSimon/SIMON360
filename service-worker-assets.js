@@ -25,7 +25,7 @@ self.assetsManifest = {
       "url": "_framework\/icudt.dat"
     },
     {
-      "hash": "sha256-Th0FcyQ0+ikWyXCDdNGhyI0xE7W+NeeGXNZRj6XwBpI=",
+      "hash": "sha256-aVu47V2CQE\/rkVO4fFaYbocBnpJ6ROQm8QbKjAbZDQo=",
       "url": "_framework\/blazor.boot.json"
     },
     {
@@ -145,7 +145,7 @@ self.assetsManifest = {
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.wasm"
     },
     {
-      "hash": "sha256-k1jaYN7JfM6RcHgWoV4M7DYSOds7oNemeaJ2XglaPD0=",
+      "hash": "sha256-1QGceiaVhkvwt8bITbhxQBGxgD2cV19mjh+1tXQg3h4=",
       "url": "_framework\/SIMON_WEB_360.wasm"
     },
     {
@@ -241,7 +241,7 @@ self.assetsManifest = {
       "url": "_framework\/System.ObjectModel.wasm"
     },
     {
-      "hash": "sha256-XUeLuB1DvfVb2gAJQDLp7AmACCUxVpOHM6lNjgCxYEU=",
+      "hash": "sha256-fhzW6j560rlXkrJaLhVbfDL0aVjhckWg23LNwnjVD\/o=",
       "url": "_framework\/System.Private.CoreLib.wasm"
     },
     {
@@ -257,7 +257,7 @@ self.assetsManifest = {
       "url": "_framework\/System.Runtime.Serialization.Primitives.wasm"
     },
     {
-      "hash": "sha256-5o6WAY3OiT7ogy155RAChU4Y0mewbyYymC8Y8ZPNVQ0=",
+      "hash": "sha256-3R1r42KKJf+8isMCmKzdqNxpFbIYe\/UaU0dDNdL9c0w=",
       "url": "_framework\/System.Runtime.wasm"
     },
     {
@@ -357,7 +357,7 @@ self.assetsManifest = {
       "url": "css\/mci-manual.css"
     },
     {
-      "hash": "sha256-6Qwi2wKz45Rouo3MuSpWOQxqbdtc6TZgpBLFLiBMs3c=",
+      "hash": "sha256-Zxu+rNNxJJ8Y4\/Q\/dF2mSN2\/nzrJPoy8Zu99G\/Bg3RQ=",
       "url": "css\/tailwind.build.css"
     },
     {
@@ -605,5 +605,5 @@ self.assetsManifest = {
       "url": "videos\/Splash_modoClaro.mp4"
     }
   ],
-  "version": "4WFhnzPw"
+  "version": "8Hgciyja"
 };
